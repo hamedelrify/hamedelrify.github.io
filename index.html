@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamed Elrify — Full-Stack Developer Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Hamed Elrify — Computer Science student and aspiring Full-Stack Developer. 6+ projects in games, web apps, and system design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">H<span class="accent">.</span>E</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="hero-gradient-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">Hamed Elrify</h1>
+      <p class="hero-headline reveal">I Build Systems That Think —<br />Not Just Screens That Look Good.</p>
+      <p class="hero-subtext reveal">
+        Ever since I started exploring computer science, I've been fascinated by how systems work beneath the surface.
+        From designing story-driven games to structuring complex databases, I turn logic into meaningful digital
+        experiences.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-number" data-target="6">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Focus Areas</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <p>Scroll Down</p>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT / USP ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Why I Build</h2>
+      <p class="section-subtitle reveal">
+        I don't just write code — I design logic. My journey started with learning Object-Oriented Programming and
+        creating my first interactive projects. Since then, I've focused on building systems that are scalable,
+        structured, and human-centered.
+      </p>
+      <div class="about-cards">
+        <div class="glass-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <h3>Clean Architecture & OOP</h3>
+          <p>Building software with solid principles — modular, maintainable, and scalable from the ground up.</p>
+        </div>
+        <div class="glass-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 7v10c0 2 1 3 3 3h10c2 0 3-1 3-3V7c0-2-1-3-3-3H7C5 4 4 5 4 7z" />
+              <path d="M9 12h6M12 9v6" />
+            </svg>
+          </div>
+          <h3>Database Design & Normalization</h3>
+          <p>Crafting efficient, normalized database schemas with clear ERDs and optimized queries.</p>
+        </div>
+        <div class="glass-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3" />
+            </svg>
+          </div>
+          <h3>Full-Stack Development</h3>
+          <p>Connecting frontend experience to backend logic — end-to-end systems that work beautifully.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Education</h2>
+      <div class="education-card glass-card reveal">
+        <div class="edu-badge">BSc</div>
+        <div class="edu-info">
+          <h3>Bachelor of Software Industry & Multimedia</h3>
+          <p class="edu-year">Third-Year Student</p>
+          <div class="edu-focus">
+            <h4>Focus Areas</h4>
+            <ul class="focus-list">
+              <li><span class="focus-dot"></span>Data Structures & Algorithms</li>
+              <li><span class="focus-dot"></span>Database Systems & Normalization</li>
+              <li><span class="focus-dot"></span>Object-Oriented Design</li>
+              <li><span class="focus-dot"></span>Software Requirements Analysis</li>
+              <li><span class="focus-dot"></span>Human-Computer Interaction</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Skills & Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-group glass-card reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">⚡</span>Programming</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">C++</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">🎨</span>Frontend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">Responsive Design</span>
+            <span class="skill-tag">Angular</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">🔧</span>Backend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">ASP.NET Core</span>
+            <span class="skill-tag">Entity Framework</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">🛠️</span>Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">DB Modeling Tools</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Development Experience</h2>
+      <div class="experience-content reveal">
+        <div class="exp-number">6<span class="accent">+</span></div>
+        <div class="exp-story">
+          <p class="exp-text">
+            Throughout my academic journey, I've built <strong>over 6 structured projects</strong> — from
+            <em>MindMaze</em>, a memory-based story game, to interactive educational websites and full-stack library
+            management systems. Each project taught me to focus on clarity, scalability, and clean architecture.
+          </p>
+          <p class="exp-text">
+            Every project pushed me to think deeper about system design, user experience, and writing maintainable code.
+            I don't just build to finish — I build to learn and to craft something meaningful.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">What I Can Do</h2>
+      <div class="services-grid">
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+          </div>
+          <h3>Frontend Development</h3>
+          <p>Modern, responsive websites with clean architecture and engaging user interfaces.</p>
+        </div>
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+          <h3>Backend Development</h3>
+          <p>Structured REST APIs with ASP.NET Core and Entity Framework at a junior level.</p>
+        </div>
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+            </svg>
+          </div>
+          <h3>Database Design</h3>
+          <p>Normalization, ERD creation, and query optimization for robust data systems.</p>
+        </div>
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <h3>System Architecture</h3>
+          <p>Clean architecture & OOP guidance for well-structured project design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Featured Projects</h2>
+      <p class="section-subtitle reveal">A selection from my <strong>6+ completed projects</strong> — each one a lesson
+        in structure, logic, and creative problem-solving.</p>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card reveal">
+          <div class="project-image"
+            style="background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%);">
+            <img src="assets/mindmaze.png" alt="MindMaze" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-tag">Pygame</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">OOP</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>MindMaze</h3>
+            <p class="project-type">Memory-Based Story Game</p>
+            <p>I designed a narrative-driven Pygame project exploring memory fragments, combining logic, storytelling,
+              and structured architecture.</p>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="project-image"
+            style="background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 50%, #0891b2 100%);">
+            <img src="assets/space-adventure.png" alt="Space Adventure" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-tag">HTML/CSS</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">UI Design</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Space Adventure</h3>
+            <p class="project-type">Creative Website for Children</p>
+            <p>I created an educational website about space with interactive planets and playful design, merging
+              creativity and clean frontend structure.</p>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="project-image"
+            style="background: linear-gradient(135deg, #064e3b 0%, #065f46 50%, #047857 100%);">
+            <img src="assets/library-system.png" alt="Library Management System" loading="lazy" />
+            <div class="project-overlay">
+              <span class="project-tag">Java</span>
+              <span class="project-tag">OOP</span>
+              <span class="project-tag">Database</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Library Management System</h3>
+            <p class="project-type">Desktop Application</p>
+            <p>Built a Java-based desktop system managing books, members, and loans with structured OOP and database
+              integration.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">What People Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card glass-card reveal">
+          <div class="quote-icon">"</div>
+          <p>Hamed approaches development with a strong focus on logic and structure. His work consistently reflects a
+            deep understanding of system design.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">P</div>
+            <div>
+              <p class="author-name">Peer Review</p>
+              <p class="author-role">Academic Colleague</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card reveal">
+          <div class="quote-icon">"</div>
+          <p>Detail-oriented and thoughtful, he builds systems, not just features. His projects always demonstrate clear
+            architecture and clean code.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div>
+              <p class="author-name">Mentor Feedback</p>
+              <p class="author-role">Academic Advisor</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Let's Build Something Meaningful</h2>
+      <p class="section-subtitle reveal">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+      <div class="contact-grid reveal">
+        <a href="mailto:hamed.elrify.dev@gmail.com" class="contact-card glass-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </div>
+          <h3>Email</h3>
+          <p>hamed.elrify.dev@gmail.com</p>
+        </a>
+        <a href="https://github.com/hamedelrify" target="_blank" rel="noopener" class="contact-card glass-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+            </svg>
+          </div>
+          <h3>GitHub</h3>
+          <p>github.com/hamedelrify</p>
+        </a>
+        <a href="https://linkedin.com/in/hamed-elrify" target="_blank" rel="noopener" class="contact-card glass-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+          </div>
+          <h3>LinkedIn</h3>
+          <p>linkedin.com/in/hamed-elrify</p>
+        </a>
+      </div>
+      <div class="contact-cta reveal">
+        <a href="mailto:hamed.elrify.dev@gmail.com" class="btn btn-glow">Start a Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="container">
+      <p class="footer-message">
+        Thank you for exploring my work. I'm <strong>Hamed Elrify</strong>, and I believe software should be structured,
+        scalable, and human-centered. Let's build meaningful systems together.
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/hamedelrify" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path
+              d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/hamed-elrify" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+        <a href="mailto:hamed.elrify.dev@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+      </div>
+      <p class="footer-copy">© 2026 Hamed Elrify. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
